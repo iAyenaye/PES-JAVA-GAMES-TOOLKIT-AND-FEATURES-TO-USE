@@ -1,0 +1,397 @@
+{
+  "jar": "e23_PES2016_Online_LAN_Options.jar",
+  "sha256": "9d1e4191052d1abbb74f8698fa01f81ac61898f65eb4fe40dbfb92cf953a95cc",
+  "bytes": 1075189,
+  "entry_count": 129,
+  "manifest": {
+    "MicroEdition-Configuration": "CLDC-1.0",
+    "MicroEdition-Profile": "MIDP-2.0",
+    "MIDlet-Name": "eFootball 23 ONLINE BY Ayenaye",
+    "MIDlet-Version": "1.7.32",
+    "MIDlet-Vendor": "Latifanz\u2122",
+    "MIDlet-Icon": "/Latifanz/Z/Icon.png",
+    "MIDlet-1": "e23 ONLINE BY Ayenaye,/Latifanz/Z/Icon.png,a",
+    "MIDlet-Build": "356",
+    "MIDlet-Delete-Confirm": "Hope You Like This Game, Thank You.. :)",
+    "MIDlet-Permissions-Opt": "javax.microedition.io.Connector.socket,javax.microedition.io.Connector.serversocket"
+  },
+  "potential_signature_entries": [],
+  "classfile_versions": {
+    "45.3": 28
+  },
+  "candidate_anchors": {
+    "low_memory": [
+      {
+        "entry": "b.class",
+        "matched": [
+          "zlowmemory"
+        ]
+      },
+      {
+        "entry": "g.class",
+        "matched": [
+          "zlowmemory"
+        ]
+      },
+      {
+        "entry": "h.class",
+        "matched": [
+          "zlowmemory"
+        ]
+      },
+      {
+        "entry": "zCamera.class",
+        "matched": [
+          "zlowmemory"
+        ]
+      },
+      {
+        "entry": "zLowMemory.class",
+        "matched": [
+          "low memory",
+          "zlowmemory",
+          "pes2016_low_memory"
+        ]
+      },
+      {
+        "entry": "zMatchHud.class",
+        "matched": [
+          "zlowmemory"
+        ]
+      },
+      {
+        "entry": "zPerf.class",
+        "matched": [
+          "zlowmemory"
+        ]
+      },
+      {
+        "entry": "zPlayer.class",
+        "matched": [
+          "zlowmemory"
+        ]
+      }
+    ],
+    "camera": [
+      {
+        "entry": "FontStyles.class",
+        "matched": [
+          "zcamera"
+        ]
+      },
+      {
+        "entry": "PlayerMenuOrder.class",
+        "matched": [
+          "zcamera"
+        ]
+      },
+      {
+        "entry": "b.class",
+        "matched": [
+          "zzcameramode",
+          "zcamera"
+        ]
+      },
+      {
+        "entry": "c.class",
+        "matched": [
+          "zcamera"
+        ]
+      },
+      {
+        "entry": "g.class",
+        "matched": [
+          "zcamera"
+        ]
+      },
+      {
+        "entry": "h.class",
+        "matched": [
+          "zcamera"
+        ]
+      },
+      {
+        "entry": "zArrow.class",
+        "matched": [
+          "zcamera"
+        ]
+      },
+      {
+        "entry": "zCamera.class",
+        "matched": [
+          "camera view",
+          "pes2016_camera",
+          "zzcameramode",
+          "zcamera"
+        ]
+      },
+      {
+        "entry": "zMatchHud.class",
+        "matched": [
+          "zzcameramode",
+          "zcamera"
+        ]
+      },
+      {
+        "entry": "zPassTarget.class",
+        "matched": [
+          "zcamera"
+        ]
+      },
+      {
+        "entry": "zPlayer.class",
+        "matched": [
+          "zcamera"
+        ]
+      }
+    ],
+    "hud": [
+      {
+        "entry": "FontStyles.class",
+        "matched": [
+          "fontstyles"
+        ]
+      },
+      {
+        "entry": "c.class",
+        "matched": [
+          "zmatchhud"
+        ]
+      },
+      {
+        "entry": "g.class",
+        "matched": [
+          "zmatchhud",
+          "zopponenthud"
+        ]
+      },
+      {
+        "entry": "zCamera.class",
+        "matched": [
+          "zmatchhud",
+          "fontstyles"
+        ]
+      },
+      {
+        "entry": "zMatchHud.class",
+        "matched": [
+          "zmatchhud",
+          "fontstyles",
+          "zopponenthud"
+        ]
+      },
+      {
+        "entry": "zPlayer.class",
+        "matched": [
+          "p1/p2",
+          "fontstyles"
+        ]
+      }
+    ],
+    "network_settings": [
+      {
+        "entry": "b.class",
+        "matched": [
+          "zonlineeditor",
+          "recordstore"
+        ]
+      },
+      {
+        "entry": "zCamera.class",
+        "matched": [
+          "recordstore"
+        ]
+      },
+      {
+        "entry": "zLan.class",
+        "matched": [
+          "zlaneditor"
+        ]
+      },
+      {
+        "entry": "zLanEditor.class",
+        "matched": [
+          "zlaneditor",
+          "recordstore"
+        ]
+      },
+      {
+        "entry": "zLowMemory.class",
+        "matched": [
+          "recordstore"
+        ]
+      },
+      {
+        "entry": "zOnline.class",
+        "matched": [
+          "zonlineeditor",
+          "pes.online.address"
+        ]
+      },
+      {
+        "entry": "zOnlineEditor.class",
+        "matched": [
+          "zlaneditor",
+          "zonlineeditor",
+          "recordstore"
+        ]
+      },
+      {
+        "entry": "zPlayer.class",
+        "matched": [
+          "recordstore"
+        ]
+      },
+      {
+        "entry": "zSprint.class",
+        "matched": [
+          "recordstore"
+        ]
+      }
+    ]
+  },
+  "warnings": [],
+  "entries": {
+    "0": "a59e8d7c87721b833ff48f9b539ef77b9ce098f6efda86021518385536bf1a3f",
+    "1": "ff9dab1f95e02fbffb37feabd153fe9055e22beea97fa399b52377b72b3b97f2",
+    "2": "89cdd751e8af10c33368b5b987055b1417e6489ed5a3c49d9b806089f0e03de2",
+    "3": "2bef6eb5b0e123e04c7883df0620a5a13e7100b5b1161ce026776eddc643ac53",
+    "4": "eebc566dbb0d165ba27aeb4a796c3673d27c232e1396508db4a95bd00be98fb1",
+    "5": "70fb35b4e2021ad7399a7971b842d3afdf698dd7dbdce343a099fab1ebb72bd9",
+    "6": "2fb11044b92f0e814c12ce1d0c45e00004f5954b3a5c8871715d86da02aee057",
+    "FontStyles.class": "4d829ba6de520ab0263cdfb6f7a6f005155b07a032f3459caaecc2bab868e47a",
+    "Latifanz/B/01.png": "fec42bf1834d29634dc7ebd7c98ba28e69e3f1cb3ee7a05f1902f1922d3438ef",
+    "Latifanz/B/02.png": "be7fc5a20c2ae4ff55e88c2b5c462dce5f9aa07cf305b8f0ed59d20d480bb8e1",
+    "Latifanz/B/05.png": "0f016318d3dc5fa41b9a4286615641896d5969e383617eb2b336a85a2b742578",
+    "Latifanz/B/BG Disclaimer.png": "20f0e48966fce3a15bd25b06fb0fd5ebf2bc7701b590f68e5d00e6393e00dee5",
+    "Latifanz/B/BG Formasi.png": "2b721e20da24e8521a77796946a33c2ad37978a16825955247a3142e00a6bbf1",
+    "Latifanz/B/BG Kostum.png": "5436e9b5747c3c19d1c82c7c7c2597a9dd657f1a8fa6320ba28f1b2f08327a61",
+    "Latifanz/B/BG Menu.png": "2053829a0eadab6cc20db70c46831879e80355bb27889ac974f62ac8f4c0af06",
+    "Latifanz/B/BG Pemain.png": "fc931427ed860db6e3a9a5e0af120e720d4edd0741fb01cfd1b77ad162e425bf",
+    "Latifanz/B/BG Splash.png": "715c8150f5623ff81c50427ac0b97c3c14c4d3f7381e14171ef4b29013227065",
+    "Latifanz/B/BG Suara.png": "60a89c6049ae91f3c7fb69b8a2c68ed5c4df23d739db2d34c16d558b75861aed",
+    "Latifanz/B/BG UCL.png": "e232552955062100c3d3659e20f84f61f843e878b1ac85728ababfe13ff90161",
+    "Latifanz/B/BG UEL.png": "0699eb26064227ebfc64a23995a6f30fc04bd8e0e5a94e85e1b9c1f3f028b9db",
+    "Latifanz/B/Bar Pemain.png": "49c42c357098c247fb397c15c027fedbe5a07fe50068762d30f8ed1a12963584",
+    "Latifanz/B/Bg Loading.png": "7c640a4124a127ca727b5d6e3e1e169f2fbbd6f9d5ebbdefd9726d58c2ca1d34",
+    "Latifanz/B/Font 1.png": "b47bf6ec8fbe16adf3f91432e04a8d038f3ccc9d45d8e564a2cdbc5b273f826e",
+    "Latifanz/B/Jersey Kiper.png": "65ce5572a5fb014034f66bdd173a6cd6424e50cd0a2e18eb9e1bb287b8bf904b",
+    "Latifanz/B/Kemampuan Pemain.png": "ff7de11e24c35095511d51b5ec95607cc1e1c0fa8fde88e2592f946306557d79",
+    "Latifanz/B/Kemampuan Tim.png": "3c8fa494819caf34b26769e63fa8c0d3bdb501fc51c522c9b8d876db4a881ab0",
+    "Latifanz/B/Kepala Pemain.png": "04e216480140534d9876d0b70315461bfc1185c59731ea8fa1cf161e8d06b27c",
+    "Latifanz/B/Kondisi Pemain.png": "60dddf25e4eebb0cc6b2a55e97bd623e605d9f7363df94ead1c9009bc95b30ab",
+    "Latifanz/B/Kursor 102.png": "c551863408c8939899aebe16cf238beeade5928288b28a9f8fce8e4e0a467db1",
+    "Latifanz/B/Kursor 240.png": "fe567305575f8665cfc4df09a66203ba2b0910406d3d0b45bc7e995c536d6142",
+    "Latifanz/B/Kursor 53.png": "7d4eae78d2109870abaa884b1a09ab6dec2c249a609b5d7a65f5e4481289d57c",
+    "Latifanz/B/Kursor Liga.png": "4883bae7d9c2205dbc853b3d7274751ab9afeed486a26d1fe868df66ab8d1bef",
+    "Latifanz/B/Lantai.png": "797ceb9b4156693ba74846109fe2449a0840950f951788812ede3646a5ef6e1c",
+    "Latifanz/B/Logo Liga.png": "bf3f748361fef2e8e56861681e31b12e9ce7f3a4c7f7d704cdde028f9b38f07a",
+    "Latifanz/B/Logo Tim 1.png": "8b957b5546d153c1909c117924248f2f0d869921c647126d2369b7387159f70e",
+    "Latifanz/B/Navibar.png": "d9dfc7ecf465ef005961d633a9fe32dad3234625abfe68e29303b9d03e132014",
+    "Latifanz/B/Panah Menu.png": "4d269c7a00277ccbbb6259bafcda5e413902cbe579cde58abf10e4e3b76d2d9f",
+    "Latifanz/B/Posisi.png": "e795fdc02c784d29bf4a0ff5bf1f717846235146acfa3915619160ea2fbd4f8b",
+    "Latifanz/B/Profil Tim.png": "9a6a08c1496a86d1a4c82429d252f2eb153ed952eb61cacd20a047d574df8056",
+    "Latifanz/B/Stadion.png": "d700e2ed5a455c25fa1271e307a8aa60ebe083f5776e8777a14cb91070cd5edd",
+    "Latifanz/B/back.png": "2a37f8cf356ad440c3ebaa5f48d6099ff6ab94409448a8b4d1ffe73e499a40ff",
+    "Latifanz/B/galeri.png": "99c8e2599edf560023b23f0e2add8e192d30caa94ef68a9143d3d4a6549c13f6",
+    "Latifanz/B/press.png": "d815f2674660d600046884ec49848bef6544b0797534a5708deea39296820682",
+    "Latifanz/E/bola cerah.png": "7e13adce0cf1fe1a7a7b36ee1bacf593bd3e67970edd8508e745de7537224c7f",
+    "Latifanz/E/bola hujan.png": "9a5c256a197eca4ec538891ee28a2dc09f1a986ef689ad2889ae0778c59939ab",
+    "Latifanz/G/BG Kedip.png": "f189aba9c28e2c73006463d2b93cc455a1c173c73b0295d6ded34e7c8e01b27e",
+    "Latifanz/G/Bar Pemain.png": "eb464a047e43e351f7bce5f6292739fd1cf10a9ca11cd8a9d46249cc28b6d992",
+    "Latifanz/G/Bendera Pojok.png": "6a279d2004f8b76e87e0c1050f053e67cef917c265d40413c2304d40e606d9ad",
+    "Latifanz/G/Gawangcerah.png": "9142ea5b92351bb397ab99c68c42665dc8f06155af7621c41a698240817c9e09",
+    "Latifanz/G/Gawanghujan.png": "840fcb222e13aa9bb7510e5b294d983881967cf832ff62a4ad4596aad385af67",
+    "Latifanz/G/Gawangsalju.png": "f0efcc8ecc9cb19466e449c968c4a87debeae5941ea8c1e97722d6ea65e4b537",
+    "Latifanz/G/Goal.png": "c2bb197004adee3d859a7c206d9f75f9d50bffa44a310082e01a67da1ec8b022",
+    "Latifanz/G/Logo Tim 2.png": "db88e7dbee730deab226f3a91a7ab780293c12559e7d5adcda81d06d96389b1c",
+    "Latifanz/G/Logo Tim 3.png": "0c7a2d9f311ce29523c4246846c412c318728cbb726bc632bd5590613ce95081",
+    "Latifanz/G/Papan Skor.png": "685c05ebf4d337dd49765cfbdf74432d0b5291be66b59a7ea865695c873b9bcd",
+    "Latifanz/G/Radar 1.png": "db9941f40c601134e5311c17fdeff9dfcd7d94253c4f0d5f351193ffb3c782d3",
+    "Latifanz/G/Radar 2.png": "99267abfdba8247750082eb09575fc86ff16fdd178a2038b7701ebb919a5588d",
+    "Latifanz/G/Radar 3.png": "fdf2d9d048a633298e3426079f5576a21c373a7389b724663a4d815deadd3728",
+    "Latifanz/G/Radar 4.png": "c751ef3543740acad0d0237a287e138d260a923918c54bb98fc43b03878c1f85",
+    "Latifanz/G/Sarung Tangan.png": "44b7096e277aa46a909cb32552332a9a5acd3eb18a1170e3363cc52dd9ec2641",
+    "Latifanz/G/TV.png": "a8bb4293c1ee8fe9017063e128bc3173d576120dd3b40795db7e7985c85b60dc",
+    "Latifanz/G/Tendangan 1.png": "d1577c70e47e6f8bc5a3917e287d0dc2e0dbfd12207d8ea6fd96268769676a31",
+    "Latifanz/G/Tendangan 2.png": "726d55d8721b11ffd997247d3c895d7da8b0efec6b781a676948dcd1a5e356ba",
+    "Latifanz/G/bgscore.png": "fb9bae1da86734a8096151e532bce35f7efb9207844b0755ac029c60ff29bf35",
+    "Latifanz/G/komentator.png": "49fe84a3c5d1878053a9781ce73c9826335a448c7eb01c0b4fdbbce24bdbcd00",
+    "Latifanz/G/lorong.png": "a79f6b00eacdf112c586c9de670b7d35fb11a9d8e68ef29b28c5461e5694d623",
+    "Latifanz/H/iklan1.png": "5ca9c14aa3d5a692402491568bbde54f032caff90e412280c711efb44c77bef8",
+    "Latifanz/H/iklan2.png": "5ca9c14aa3d5a692402491568bbde54f032caff90e412280c711efb44c77bef8",
+    "Latifanz/H/iklan3.png": "5ca9c14aa3d5a692402491568bbde54f032caff90e412280c711efb44c77bef8",
+    "Latifanz/H/lapangan cerah.png": "ffa6d6a05af38ed09bc78652d86f560211d4285f934b41370bb1706c0d3a55c9",
+    "Latifanz/H/lapangan hujan.png": "1437808e19752477493395e6240687c016af4697a3fc9d48e5d8bcab60c82f1c",
+    "Latifanz/H/lapangan salju.png": "fa4ef68dc8b19c3f4cf51d57c04b538e8d0553ed243f14d7f9f1ff8f2ba62aa4",
+    "Latifanz/H/tribun.png": "96057265a3f816fa91c3a997def9b40dc42f768e8ade43643232875d9bf81907",
+    "Latifanz/Z/Icon.png": "728c2644182a652cad04bd959bfc74d584cd2d9a782921943e91ceae8a086dd4",
+    "META-INF/MANIFEST.MF": "0b9ec6a1ed58dde7bde2137ed5318d544a15bf83fd982ef2775d6e4978e3f4f9",
+    "PlayerMenuOrder.class": "6bce278d783b770f7870be2d9c2eb261f5f1de51aa0980db69b2e06325ce43c4",
+    "a.class": "a2723ee7cf198a5018ef8b15fe93d1938f1af790d460b24a57a6d2547168a6b0",
+    "b.class": "578dc670fd6bf0103462618d68355ca2e9eed5f92adcc41557aecf80a633f1f9",
+    "c.class": "44c353188872224ee0d0cac07eebe6b890cada03be372456351cbe0876b7afb8",
+    "d.class": "b1cb9ffcd9c1e25996de8aeb4ee62cedbf9206375730ee8207494d939a93f586",
+    "disclaimer": "7c86d63aedceb42c8770069f3a41eec5cca773871dc107081c7d437654202fa2",
+    "e.class": "68bb9d9a0a46d58a7167341c9c0fcda3747e9f7a2c81e8b855bee36f2ae83382",
+    "f.class": "1ebbd7ff761624698fef0bb0d46faab4636f3ad27db8aadfd8c6037bdc064e5a",
+    "g.class": "69692600dd670aed9f9341710d1b27996e35fc379d693c647c9cd3b1774d453c",
+    "gmg_de.txt": "68f1756f1240f5d9bb5321809a8b62ec71ac3d2c99b447deedafc6a8da30c3fd",
+    "gmg_en.txt": "3da360dfd1ecd443b51ffb0974d06efd25302301561705685041ee107291cc67",
+    "gmg_es.txt": "2888cc184432bcf0e010d741821ff6c9e72bb292318cd26d3534b92fa8902e29",
+    "gmg_fr.txt": "4fa2d7e4c0e30c146f66d55625bd745a68b11c0ecc5e2054d6250c9bea3cdfa5",
+    "gmg_it.txt": "7de4a0af18d8456879159d8d1bc714ca764977ad728828cc5b1d56f723dfd273",
+    "gmg_pt.txt": "2a9f1c6a244a66d3bab92796cbff1fd69582f337c27f89f883a8a4fbf2664c00",
+    "h.class": "21030d2e087e9e77cdedddeefdac8a170d943459bf98337a584bc51a20867fbf",
+    "i.class": "304fee65c28d61cb25d10ee7f31571e7deb103ea3bea286edd7a8df5aeabe03b",
+    "j": "a9c53c4bb83dc34facadbf9d7f09419d3e22abad46d45c4c29fec9dd3e585fc5",
+    "k": "456ccbf1b0a65c0399bb1a57d4e7ea2266a7548060c1a5c8882d1ce3248e9b07",
+    "l": "6140ac9dafd4e73a0886927a84dfc9cb3b9074cd039543d989f31ce77f867f52",
+    "lan.txt": "6c19f245f475df7a063f2a8d871bb2e04ff0001eec9a737dac92a7d637c652d7",
+    "m": "4a0e177b7f460a48f82bc592b9fed8f73d9c55e4662e7ce43365d3bf38ade779",
+    "n": "0b19db7578a297345accaedf47e679646246d071d687fef008512ea9bce20f9a",
+    "o": "ccc679a7deba29ef3153634ba692fa1e64c8b652753eb0b22cb45fd40a728811",
+    "og_arrows.png": "37b759e4733e18347d8358be5fffdde3aa856ac837eabe488e99b0b59a34dfbb",
+    "online.txt": "703824dc047b29e478afad0f93c59304b3fae006825983db43917d0130d75b3d",
+    "p": "2df638be6de2ed3a42436ebc6440f15a2e540654a23c2a67217d9b9608757652",
+    "q": "a6dd345591168a7a3f4e4dcffad73b68c60033f921ab028e06c02b1f534c414e",
+    "r": "0290b324706762da50177cc37e2f80b230a423859da6065862f4faf9a99f56f0",
+    "s": "e0969ff37f1a0f775d5debc600511d8f9eb28032c262d99ebaad04ce22553f74",
+    "t": "e65c441c474d580d5d5e602157b669e402a856cb8d0d7f78bb1d2646a5f819d0",
+    "u": "e4ea677f4f6e2f3a71c72817d710a174034b9664ab469c1ef967c19f36d07119",
+    "v": "61b2bc9b55b42b2741719c7c3424116e8cab362cb3eda6df8748792ee3de3220",
+    "w": "fd21b470ca23551dcf24918a9014ce3fbe39c9aedfe8fed8c04ed0306689569b",
+    "x": "6912882627bbd9bb45a2c6f370a5d41ee7cac3e946ab64b51ff31a632195d7cc",
+    "y": "3ca2f94f33e217ec7410394115f6ffd657d8185c5683716bf670b02dec276103",
+    "z": "43c4bab43b984e49dca2e8ac9b1a6b58eab6502996f97f277b0b336c5546a1cd",
+    "zArrow.class": "ad160fe6f14e208c6b6636917a9d8302b5931999e6d4aa002d02a7d4f570db9a",
+    "zCamera.class": "08711c523242e151d8e6aca2ee1f19c1ed603c0e059fe02f690226a154ce0997",
+    "zDsp.class": "83850fba93142755d451351679c0eda10e5dd9a71decf88219705e39442d5f8b",
+    "zEdgeTarget.class": "8b0baa50a699645f04dfe51608ef162a0b9265ced6dba72893688aa56770c32f",
+    "zInput.class": "a5ccc367bf5a1453a3caaa0b3bf40dcd42f81d2b1d157432c24bb434c359b3a6",
+    "zLagCache.class": "837d6d2779322db4d6c75a1e907a10525da99217f252cc1278ee1e47b08b858c",
+    "zLan.class": "fcc31d60336b05ac51406302d3ba5b8bc571389b7bef9f4c50e24423a9d1bd1a",
+    "zLanEditor.class": "7074d6606ad1a127267ee6e6a3baccb7f3bf69aa5bb85d40fe14764b21c77a65",
+    "zLocal.class": "8283fc4c486f98bcb7c886886e9dff7795c4e0d2dfec8b66cb6c3b77a89554dd",
+    "zLowMemory.class": "fcb0eca495151a9954846bdd5b681fe8a3e8f42bf7fcd540efdbfb15a8baec33",
+    "zMatchHud.class": "e00ec89fde35a4f4984a5ca3fc756acb6c8272b48238f30a754a92f5f523c8e8",
+    "zOnline.class": "449d11984b9bd2afa5d03256cab0b7ae4383a2b79e7b6e1d60116d0c6a142ffd",
+    "zOnlineEditor.class": "1b4cc91d08711757e0f526681dda6dc95e414d4e42309027ef59b5b75ecaec9b",
+    "zPassTarget.class": "87d2f3b4bd31a81f14206c920b8126aadafe2820f4ed6f2b0ba5fa8553cd708d",
+    "zPerf.class": "9beffbc19ede797f56733686d2b0edfe4b62318a88cd3633bba9136e16dc219b",
+    "zPlayer.class": "8a2f170cadf53b8353c7db9215424e706b6aba52e369cb67d61a57dbc329b071",
+    "zSprint.class": "c2b7b4bb6c64572b2ff649938ce984ecf28bd26e443bc0f2878ea2f0e143fa51"
+  },
+  "entry_delta": {
+    "baseline_sha256": "aebc3211eb80e4527c41be28cc15a55f7a72bbc2ac7d322d5eefc0dde3709233",
+    "added": [],
+    "removed": [],
+    "changed": [
+      "META-INF/MANIFEST.MF",
+      "b.class",
+      "zCamera.class",
+      "zMatchHud.class",
+      "zPerf.class"
+    ]
+  }
+}

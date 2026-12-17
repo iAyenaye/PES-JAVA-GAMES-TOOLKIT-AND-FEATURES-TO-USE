@@ -1,0 +1,13 @@
+# LAN settings for PES 2016 multiplayer (edit this file inside the jar with 7-Zip, or ask me for a build with your IP in it)
+#
+# TCP port the HOST listens on and the JOIN players connect to.
+# Both players must use the same value.
+port=5555
+#
+# Hosts to join. JOIN (AUTOMATIC) tries them in this order.
+# JOIN (MANUAL) shows them as a list so you can pick one.
+# Add one 'host=' line per address. You can also write ip:port to use a different port.
+#   same PC .............. 127.0.0.1
+#   same Wi-Fi / router .. the host PC's LAN IP, e.g. 192.168.1.20
+#   Radmin VPN ........... the host's Radmin IP, e.g. 26.12.34.56
+host=127.0.0.1

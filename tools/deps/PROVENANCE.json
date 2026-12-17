@@ -1,0 +1,41 @@
+{
+  "libraries": [
+    {
+      "coordinate": "org.ow2.asm:asm-all:5.2",
+      "filename": "asm-all.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-all/5.2/asm-all-5.2.jar",
+      "sha256": "7fbffbc1db3422e2101689fd88df8384b15817b52b9b2b267b9f6d2511dc198d"
+    },
+    {
+      "coordinate": "org.microemu:microemu-javase:2.0.4",
+      "filename": "microemu-javase.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/microemu/microemu-javase/2.0.4/microemu-javase-2.0.4.jar",
+      "sha256": "3be800a69fa69b198d690fad774455bff310e32262e8db793795f66d940f78a9"
+    },
+    {
+      "coordinate": "org.microemu:microemu-midp:2.0.4",
+      "filename": "microemu-midp.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/microemu/microemu-midp/2.0.4/microemu-midp-2.0.4.jar",
+      "sha256": "f6f5bf17e9a8ac406c531dd2b684cadce649733e33546d55d4e6f5f52c1451c3"
+    },
+    {
+      "coordinate": "org.microemu:microemu-cldc:2.0.4",
+      "filename": "microemu-cldc.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/microemu/microemu-cldc/2.0.4/microemu-cldc-2.0.4.jar",
+      "sha256": "d97f5fc83dcd27bef601cdf21fdc029ffc3d8d8b00e400180c0c0ad55a5a498a"
+    },
+    {
+      "coordinate": "org.microemu:microemu-javase-swing:2.0.4",
+      "filename": "microemu-swing.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/microemu/microemu-javase-swing/2.0.4/microemu-javase-swing-2.0.4.jar",
+      "sha256": "4b8653aa8259d55ba13fd9da9e3a55bf2ef660edffa073ef7a6f1160ba001639"
+    },
+    {
+      "coordinate": "net.sf.bluecove:bluecove:2.1.0",
+      "filename": "bluecove.jar",
+      "url": "https://repo.maven.apache.org/maven2/net/sf/bluecove/bluecove/2.1.0/bluecove-2.1.0.jar",
+      "sha256": "add9a58dbee3eaa35a062010a11066ba772a72119f24165f4adf0e19e60a4b8a"
+    }
+  ],
+  "note": "These library JARs are bundled. A full JDK 8 is installed separately; see docs/JDK8.md."
+}

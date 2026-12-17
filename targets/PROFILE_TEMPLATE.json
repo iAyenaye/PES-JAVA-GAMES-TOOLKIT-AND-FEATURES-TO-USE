@@ -1,0 +1,42 @@
+{
+  "target_jar": "",
+  "target_sha256": "",
+  "input_inventory": "",
+  "features_requested": [],
+  "java_me": {
+    "midlet_name": "",
+    "launcher_entry": "",
+    "vendor": "",
+    "classfile_version": "",
+    "stack_map": ""
+  },
+  "camera_policy": {
+    "normal_mode": null,
+    "low_memory_toggle": null,
+    "preferred_view_storage": null,
+    "menu_read_hooks": [],
+    "menu_write_hooks": [],
+    "effective_view_hooks": [],
+    "hud_consumers": [],
+    "buffer_release": null,
+    "persistence": null
+  },
+  "hooks": [
+    {
+      "feature": "",
+      "owner": "",
+      "method": "",
+      "descriptor": "",
+      "evidence": "",
+      "expected_count": null
+    }
+  ],
+  "expected_entry_delta": {
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "automated_tests": [],
+  "manual_tests": [],
+  "not_tested": []
+}

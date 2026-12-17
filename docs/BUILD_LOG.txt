@@ -1,0 +1,62 @@
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Lag site: b.j(II)V /Latifanz/B/BG Suara.png -> background
+Lag site: b.E()V /Latifanz/B/back.png -> background
+Lag site: b.ci()V /Latifanz/B/BG Disclaimer.png -> background
+Lag site: b.aO()V /Latifanz/B/Profil Tim.png -> profile
+Lag site: b.aQ()V /Latifanz/B/BG Kostum.png -> kit
+Lag site: b.aQ()V /Latifanz/B/Lantai.png -> floor
+Lag site: b.aW()V /Latifanz/B/BG Formasi.png -> formation
+Lag site: g.C()V /Latifanz/G/BG Kedip.png -> background
+Lag site: g.v()V /Latifanz/G/komentator.png -> commentator
+Lag site: g.v()V /Latifanz/G/bgscore.png -> score
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+PASS 111 LAN editor checks: real key hooks, validation, Save/Cancel/Defaults, RMS reload, and actual LAN host/auto/manual role settings.
+PASS 32 e23 port checks: menu order, Online editor lifecycle and defaults, settings mapping and RMS persistence.
+PASS 5858 e23 match HUD and weather checks (4 cameras, 5 sizes, 6 styles).
+PASS 227 e23 opponent HUD checks (four cameras, fixed right edge, selection, bar and glyph pixels, modes, safe inputs and renderer exits).
+PASS 145 e23 edge badges, player bar, Retro Cup sizes and pass-target regressions.
+PASS 44 e23 Camera View lock, zoom buffer, and RMS checks.
+PASS 38 e23 lag cache checks (10 guarded routes, image identity/pixels, single-slot eviction, transition/match lifecycle).
+PASS 11926 e23 match stamina and Formation-value checks (both teams).
+{
+  "previous_release_sha256": "9d1e4191052d1abbb74f8698fa01f81ac61898f65eb4fe40dbfb92cf953a95cc",
+  "changed_vs_previous": [
+    "PlayerMenuOrder.class",
+    "zMatchHud.class"
+  ],
+  "added_vs_previous": [],
+  "input_e23_sha256": "12e506208cf6ba75154c73b536c9a33c65a2b5da9cb9f0ebdc6e6849b24b457d",
+  "input_wok_sha256": "d5f4d676d2e4dd54ae6e41ab4cdd85009de14859959e02c35b24a30e5915f2db",
+  "jar_sha256": "6aed785153c0a83595c57c82cc771eb92c0f36de22176a881277f89336c155d9",
+  "jar_bytes": 1074964,
+  "jad_sha256": "83c021432e53fb8f885789f687ae7c85db41ecc15807293eda38bf48d0d4ded9",
+  "changed": [
+    "FontStyles.class",
+    "META-INF/MANIFEST.MF",
+    "PlayerMenuOrder.class",
+    "b.class",
+    "c.class",
+    "d.class",
+    "g.class",
+    "zCamera.class",
+    "zLocal.class",
+    "zOnline.class",
+    "zPlayer.class"
+  ],
+  "added": [
+    "online.txt",
+    "zLagCache.class",
+    "zMatchHud.class",
+    "zOnlineEditor.class"
+  ],
+  "validation": [
+    "SHA-256 input guards",
+    "ASM method data-flow analysis",
+    "CLDC StackMap and class-version check",
+    "ZIP CRC and exact entry/diff allowlists against the baseline and previous playable JAR",
+    "Branding applied to both MIDlet names, matched in JAD; JAD uses final JAR length",
+    "Headless Java 8/MicroEmulator LAN editor, targeted port, match HUD/weather, pass receiver across all PLAYER modes, opponent corner HUD, edge/pass/font regressions, Low Memory camera/menu/buffer/RMS and Normal 2D HUD parity, PNG cache routing/lifecycle, and both teams\u2019 stamina tests; Java -Xverify:all"
+  ]
+}
